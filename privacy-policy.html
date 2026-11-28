@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Investing-Buddy Studio Publisher</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 26px; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: var(--accent); font-weight: 600; }
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Privacy Policy for Investing-Buddy Studio Publisher</h1>
+      <p><strong>Effective Date:</strong> November 28, 2026</p>
+      <p>
+        <strong>Investing-Buddy Studio Publisher</strong> ("the Application") is an internal, single-creator publishing automation
+        tool operated solely by Joseph Alvin Tan for the YouTube channel
+        <a href="https://www.youtube.com/channel/UCKq7DrAJ0a5g1fSHsj41CDg" target="_blank" rel="noopener">@Investing-Buddy</a>.
+        The Application is not offered to the general public or third-party users.
+      </p>
+
+      <h2>1. Use of YouTube API Services &amp; Terms of Service</h2>
+      <p>
+        This Application uses <strong>YouTube API Services</strong> to upload original educational financial research videos,
+        custom thumbnails, and owner descriptions to the owner's channel. By operating this Application, the owner agrees to be
+        bound by the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a>
+        and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+      </p>
+
+      <h2>2. OAuth Scopes &amp; Authorized Data Access</h2>
+      <p>The Application requests only the minimum OAuth 2.0 scopes needed for automated publishing to the owner's channel:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/youtube.upload</code> — Upload owner-generated MP4 videos and scheduled release timestamps.</li>
+        <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code> — Attach custom thumbnails and post the owner's summary comment on newly uploaded channel videos.</li>
+      </ul>
+
+      <h2>3. Data Collection, Storage &amp; Sharing</h2>
+      <ul>
+        <li><strong>No Third-Party User Data:</strong> The Application does not collect, access, read, scrape, store, or process personal data from external users, viewers, or other YouTube channels.</li>
+        <li><strong>Owner Publishing State Only:</strong> After an upload completes, the Application records only the episode identifier, ticker symbol, publish timestamp, and resulting owner video ID/URL in a private repository state file (<code>state/published.json</code>) to prevent duplicate uploads.</li>
+        <li><strong>OAuth Credentials:</strong> The owner's OAuth client credentials and refresh token are stored encrypted inside private GitHub Actions repository secrets and are never exposed publicly or shared with third parties.</li>
+        <li><strong>Zero Sale or Transfer of Data:</strong> No API data or Google user data is sold, rented, or transferred to any third party, advertising broker, or external AI training pipeline.</li>
+      </ul>
+
+      <h2>4. Data Deletion &amp; Revoking Access</h2>
+      <p>
+        Because only the channel owner authenticates with the Application, OAuth access can be revoked at any time via the
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Security Settings (Third-party apps &amp; services)</a>
+        page and by deleting the stored credentials from private repository secrets.
+      </p>
+
+      <h2>5. Contact Information</h2>
+      <p>
+        For privacy inquiries or questions regarding Investing-Buddy Studio Publisher, contact:<br>
+        <strong>Joseph Alvin Tan</strong> &mdash; <a href="mailto:tan.josephalvin@gmail.com">tan.josephalvin@gmail.com</a>
+      </p>
+
+      <footer>
+        <a href="./index.html">&larr; Back to Application Overview</a>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
